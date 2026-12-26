@@ -40,6 +40,5 @@ Where do the emissions in a uniform supply chain come from, which changes would 
 - The cost ranking depends on assumed premiums, so the break-even premium is the safer takeaway.
 - No licensed database values (such as ecoinvent) are used or published.
 
-## Questions I would want challenged
-- Do garment weights and size assumptions reflect what women and girls actually buy and wear?
+## Question I would want challenged
 - If a material switch raised prices, who would pay, and is that a fair place for the cost to land?
