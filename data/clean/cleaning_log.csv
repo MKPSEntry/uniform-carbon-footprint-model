@@ -1,0 +1,7 @@
+rule,rows_affected
+Dropped exact duplicate rows,1
+Product names that could not be matched,0
+Unit values converted from text to numbers,10
+"Dropped zero, negative or non-numeric units",1
+2023 figures carried forward from 2022 (flagged),1
+Products still missing a figure,1
