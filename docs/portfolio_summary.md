@@ -1,7 +1,5 @@
 # Portfolio Summary: Mapping the Carbon Footprint of a Uniform Range
 
-*Draft in my own voice. Please review before publishing.*
-
 ## Overview
 - Rebuilt in Python from an analysis I completed on real data, using an invented uniform range so nothing confidential is shown.
 - Estimates cradle-to-gate emissions stage by stage, tests three reduction levers, and adds an uncertainty range and a cost-per-tonne view that the original did not have.
